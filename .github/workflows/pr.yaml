@@ -13,7 +13,6 @@ jobs:
       - build-details
       - changed-files
       - checks
-      - devcontainer
       - conda-python-build
       - conda-python-tests
       - wheel-build-nx-cugraph
@@ -119,27 +118,6 @@ jobs:
     permissions:
       actions: read
       contents: read
-      packages: read
-      pull-requests: read
-  devcontainer:
-    secrets: inherit # zizmor: ignore[secrets-inherit]
-    uses: rapidsai/shared-workflows/.github/workflows/build-in-devcontainer.yaml@main
-    with:
-      arch: '["amd64", "arm64"]'
-      cuda: '["13.4"]'
-      node_type: "cpu8"
-      env: |
-        SCCACHE_DIST_MAX_RETRIES=inf
-        SCCACHE_SERVER_LOG=sccache=debug
-        SCCACHE_DIST_FALLBACK_TO_LOCAL_COMPILE=false
-      build_command: |
-        sccache --zero-stats;
-        build-all -j0 --verbose;
-        sccache --show-adv-stats;
-    permissions:
-      actions: read
-      contents: read
-      id-token: write
       packages: read
       pull-requests: read
   checks:
