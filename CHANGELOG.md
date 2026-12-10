@@ -1,3 +1,24 @@
+# nx-cugraph 26.12.00 (9 Dec 2026)
+
+### 🐛 Bug Fixes
+### 🛠️ Improvements
+* Update pip devcontainers to UCX 1.21 by @bdice in https://github.com/rapidsai/nx-cugraph/pull/285
+* Use new `verify-dependencies` hook from pre-commit-hooks by @KyleFromNVIDIA in https://github.com/rapidsai/nx-cugraph/pull/286
+* ci: use proxy cache for pypi.anaconda.org, remove pip indices from dependencies.yaml by @jameslamb in https://github.com/rapidsai/nx-cugraph/pull/291
+* Drop Python 3.11 support by @jameslamb in https://github.com/rapidsai/nx-cugraph/pull/293
+* Forward CUDA version to the nx-cugraph conda build script by @vyasr in https://github.com/rapidsai/nx-cugraph/pull/294
+* Use new `constraints` type from DFG by @KyleFromNVIDIA in https://github.com/rapidsai/nx-cugraph/pull/297
+* Remove CI telemetry setup and reporting by @msarahan in https://github.com/rapidsai/nx-cugraph/pull/296
+* Remove `constraints` argument from `rapids-generate-pip-constraints` by @KyleFromNVIDIA in https://github.com/rapidsai/nx-cugraph/pull/298
+* Build and test with CUDA 13.4.3 by @jameslamb in https://github.com/rapidsai/nx-cugraph/pull/299
+* ci: Revert matrix_type overrides in for CUDA 13.4 by @jameslamb in https://github.com/rapidsai/nx-cugraph/pull/301
+* Seed pre-commit cache from main builds by @bdice in https://github.com/rapidsai/nx-cugraph/pull/290
+* Update pip devcontainers to UCX 1.21.1 by @jameslamb in https://github.com/rapidsai/nx-cugraph/pull/307
+* Deprecate nx-cugraph with final release 26.12 by @rlratzel in https://github.com/rapidsai/nx-cugraph/pull/305
+
+
+**Full Changelog**: https://github.com/rapidsai/nx-cugraph/compare/v26.12.00a...release/26.12
+
 # nx-cugraph 26.10.00 (7 Oct 2026)
 
 ### 🐛 Bug Fixes
