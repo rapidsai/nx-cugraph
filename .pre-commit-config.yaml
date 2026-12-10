@@ -140,7 +140,7 @@ repos:
             ^[.]pre-commit-config[.]yaml$|
             recipe[.]yaml$
       - id: verify-alpha-spec
-        args: ["--fix"]
+        args: ["--fix", "--mode", "release"]
       - id: verify-pyproject-license
       - id: verify-hardcoded-version
         exclude: "(?x)\n  devcontainer[.]json$|\n  dependencies[.]yaml$|\n  ^[.]github/workflows/|\n  [.]md$|\n  pom[.]xml$|\n  ^[.]pre-commit-config[.]yaml$|\n  [.]rst$|\n  ^conda/environments/|\n  ^[.]github/ISSUE_TEMPLATE/\n|^(?:notebooks/cugraph_benchmarks/nx_cugraph_benchmark\\.ipynb)$"
