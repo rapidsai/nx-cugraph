@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > nx-cugraph is deprecated. RAPIDS 26.12 was its last release.
 > For GPU-accelerated graph algorithms in Python, migrate to [cuGraph](https://github.com/rapidsai/cugraph).
-> For more details, see https://deploy-preview-869--docs-rapids-ai.netlify.app/notices/rsn0066/
+> For more details, see https://docs.nvidia.com/datascience/notices/rsn0066/
 
 # <div align="left"><img src="img/rapids_logo.png" width="90px"/>&nbsp;nx-cugraph - GPU Backend for NetworkX</div>
 
